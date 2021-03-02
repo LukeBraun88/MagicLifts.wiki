@@ -37,7 +37,7 @@
 | `reps`        | integer       | notNull                               |
 | `weight`      | integer       | notNull                               |
 | `date`        | date          | notNull                               |
-| `difficulty`  | select        | notNull, choices="easy, medium, hard" |
+| `difficulty`  | string        | notNull, choices="easy, medium, hard" |
 | `notes`       | textarea(256) |                                       |
 | `liftId`      | integer       | notNull, foreignKey                   |
 | `createdAt`   | datetime      | notNull                               |
