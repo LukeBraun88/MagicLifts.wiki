@@ -3,10 +3,10 @@
 | column name      | data type   | details                        |
 | ---------------- | ----------- | ------------------------------ |
 | `id`             | integer     | notNull, primaryKey            |
-| `name`           | string(35)  | notNull                        |
-| `username`       | string(35)  | notNull, unique                |
+| `name`           | string(40)  | notNull                        |
+| `username`       | string(40)  | notNull, unique                |
 | `hashedPassword` | string      | notNull                        |
-| `email`          | string(256) | notNull, unique                |
+| `email`          | string(255) | notNull, unique                |
 | `createdAt`      | datetime    | notNull                        |
 | `updatedAt`      | datetime    | notNull                        |
 
