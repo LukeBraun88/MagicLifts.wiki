@@ -5,8 +5,8 @@
 | `id`             | integer     | notNull, primaryKey            |
 | `name`           | string(40)  | notNull                        |
 | `username`       | string(40)  | notNull, unique                |
-| `hashedPassword` | string      | notNull                        |
 | `email`          | string(255) | notNull, unique                |
+| `hashedPassword` | string(255) | notNull                        |
 | `createdAt`      | datetime    | notNull                        |
 | `updatedAt`      | datetime    | notNull                        |
 
@@ -19,7 +19,7 @@
 | ------------- | ------------- | ---------------------------------------------------------- |
 | `id`          | integer       | notNull, primaryKey                                        |
 | `title`       | string(50)    | notNull, unique                                            |
-| `description` | textarea(256) |                                                            |
+| `description` | textarea(255) |                                                            |
 | `bodyPart`    | string        | notNull                                                    |
 | `userId`      | integer       | notNull, foreignKey                                        |
 | `createdAt`   | datetime      | notNull                                                    |
@@ -37,8 +37,8 @@
 | `reps`        | integer       | notNull                               |
 | `weight`      | integer       | notNull                               |
 | `date`        | date          | notNull                               |
-| `difficulty`  | string        | notNull, choices="easy, medium, hard" |
-| `notes`       | text          |                                       |
+| `difficulty`  | string        | notNull                               |
+| `notes`       | text(255)     |                                       |
 | `liftId`      | integer       | notNull, foreignKey                   |
 | `createdAt`   | datetime      | notNull                               |
 | `updatedAt`   | datetime      | notNull                               |
