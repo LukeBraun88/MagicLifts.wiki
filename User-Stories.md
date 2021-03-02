@@ -46,7 +46,7 @@
 ### As a user I want to be able to create, edit, and delete lifts.
 - [ ] How do I create a new lift?
 **There will be a user friendly form available to fill in the title, description, and body part to create lifts.**
-- [] How do I edit or delete a lift that I have already created?
+- [ ] How do I edit or delete a lift that I have already created?
 **There are 3 dots on the lift box that when clicked, will give you options to edit or delete the lift.**
 
 ### As a user I want to be able to view stats such as amount of reps and weight that I was able to do for my lifts.
