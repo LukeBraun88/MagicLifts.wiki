@@ -58,7 +58,7 @@
 ### As a user I want to be able to create, edit, and delete stats.
 - [ ] How do I create a new stat?
 **There will be a user friendly form available to fill in the sets, reps, time, weight, date, difficulty, and any extra notes you want to include to create a new stat.**
-- [] How do I edit or delete a stat that I have already created?
+- [ ] How do I edit or delete a stat that I have already created?
 **There are 3 dots on the stat box that when clicked, will give you options to edit or delete the lift.**
 
 ## 3. Interactive Body Stories
