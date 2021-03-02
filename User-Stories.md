@@ -74,11 +74,11 @@
 ## 4. Performance Graphs
 
 ### As a user I want to be able to see graphs that outline my progress.
-- [ ]How will I see progress on a lift?
+- [ ] How will I see progress on a lift?
 **Included are graphs that take the data from your stats and give visual representations for a better idea on what you need to improve.**
 
-- [ ]Can I see graphs based on certain lifts?
+- [ ] Can I see graphs based on certain lifts?
 **Absolutely! Users can select which lift they would like to see graphs for and the data will be displayed immediately.**
 
-- [ ]What will the graphs be based off of?
+- [ ] What will the graphs be based off of?
 **Graphs are based on the stat weight and reps and ordered by date.**
