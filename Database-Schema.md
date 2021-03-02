@@ -20,7 +20,7 @@
 | `id`          | integer       | notNull, primaryKey                                        |
 | `title`       | string(50)    | notNull, unique                                            |
 | `description` | textarea(256) |                                                            |
-| `bodyPart`    | select        | notNull, choices="shoulders, abs, arms, chest, back, legs" |
+| `bodyPart`    | string        | notNull                                                    |
 | `userId`      | integer       | notNull, foreignKey                                        |
 | `createdAt`   | datetime      | notNull                                                    |
 | `updatedAt`   | datetime      | notNull                                                    |
