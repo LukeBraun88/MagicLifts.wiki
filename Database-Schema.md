@@ -34,11 +34,10 @@
 | ------------- | ------------- | ------------------------------------- |
 | `id`          | integer       | notNull, primaryKey                   |
 | `sets`        | integer       | notNull                               |
-| `reps`        | integer       |                                       |
-| `time`        | integer       |                                       |
-| `weight`      | integer       | notNull                               | --> organize by date in lifts table
-| `date`        | date          | notNull                               |--> calender selector
-| `difficulty`  | select        | notNull, choices="easy, medium, hard" | (ready to increase intensity)
+| `reps`        | integer       | notNull                               |
+| `weight`      | integer       | notNull                               |
+| `date`        | date          | notNull                               |
+| `difficulty`  | select        | notNull, choices="easy, medium, hard" |
 | `notes`       | textarea(256) |                                       |
 | `liftId`      | integer       | notNull, foreignKey                   |
 | `createdAt`   | datetime      | notNull                               |
